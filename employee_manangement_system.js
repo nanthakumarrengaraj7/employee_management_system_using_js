@@ -102,7 +102,7 @@ console.log("\n");
 
 //seal the employee data:
 console.log("Sealing Employee data:")
-sealEmployeeData(2);
+sealEmployeeData(4);
 
 //change the employee data after sealing:
 employeeDB[4].name = "pavi";
